@@ -186,16 +186,4 @@ src/tracing.py                  Traçage Langfuse optionnel
 tests/                          Tests unitaires
 ```
 
-## Limites connues
 
-- Pas de gestion des versions de contrat, des dates d'effet, des pièces de
-  sinistre ni des habilitations.
-- La matrice d'embeddings tient en mémoire : suffisant pour les 112 clauses
-  actuelles, pas pour un gros corpus.
-- Le seuil de correspondance est calé sur le jeu d'évaluation lui-même ; il
-  faudrait un jeu séparé pour le valider.
-- Les réponses du modèle varient d'un passage à l'autre malgré une température
-  nulle : les chiffres de génération bougent de quelques points entre deux
-  évaluations.
-- Les conversations ne sont pas persistées.
-- Toute décision communiquée à un client doit être validée par un gestionnaire.
